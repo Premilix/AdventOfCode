@@ -6,7 +6,7 @@ out/
 
 ### User specified ###
 aoc.iml
-.xml
+*.xml
 
 ### Eclipse ###
 .apt_generated
